@@ -88,13 +88,15 @@ export default function HomePage() {
     (a, b) => new Date(b.publishedAt) - new Date(a.publishedAt)
   );
 
-  const lead = articles.find(article => article.slug === "mark-rossini-pardon-puerto-rico-case") || byPublishedDesc[0];
+  const lead = articles.find(article => article.slug === "wanda-vazquez-regulatory-timeline-government-account") || byPublishedDesc[0];
   usedSlugs.add(lead.slug);
   const leadAuthor = getAuthor(lead.authorSlug);
 
   const sideSlugs = [
+    "mark-rossini-pardon-puerto-rico-case",
+    "alina-habba-turhan-mildon-venezuela-business-washington",
     "trump-alina-habba-50-million-contract",
-    "alina-habba-mildon-herrera-velutini-family",
+    // "alina-habba-mildon-herrera-velutini-family",
   ];
   const pinnedSide = sideSlugs
     .map(slug => articles.find(article => article.slug === slug))

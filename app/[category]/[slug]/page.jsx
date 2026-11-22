@@ -307,6 +307,7 @@ import ClientArticlePage from "@/components/ClientArticlePage";
 import CaseReport from "@/components/CaseReport";
 import ClientArticlePageTwo from "@/components/ClientArticlePageTwo";
 import ClientArticlePageThree from "@/components/ClientArticlePageThree";
+import RegulatoryTimelineAnalysis from "@/components/RegulatoryTimelineAnalysis";
 
 export function generateStaticParams() {
   return articles.map((article) => ({
@@ -414,6 +415,18 @@ export default async function ArticlePage({ params }) {
 
   const newsArticleSchema = newsArticleJsonLd(article, author, wordCount);
   const breadcrumbJsonLd = articleBreadcrumbs(article);
+
+  if (article.template === "regulatory-timeline") {
+    return (
+      <RegulatoryTimelineAnalysis
+        article={article}
+        author={author}
+        related={fallbackRelated}
+        schema={newsArticleSchema}
+        breadcrumbs={breadcrumbJsonLd}
+      />
+    );
+  }
 
   if (article.template === "case-report") {
     return (

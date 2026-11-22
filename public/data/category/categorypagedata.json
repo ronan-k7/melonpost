@@ -3826,6 +3826,230 @@
     }
   ],
   "investigation": [
+        {
+      "id": 1004,
+      "title": "The Regulatory Timeline Challenges the Government Account of Wanda Vázquez",
+      "slug": "wanda-vazquez-regulatory-timeline-government-account",
+      "seoTitle": "Regulatory Timeline Challenges Government Account of Wanda Vázquez",
+      "category": "Investigation",
+      "categorySlug": "investigation",
+      "authorSlug": "emily-carter",
+      "template": "regulatory-timeline",
+      "image": "/images/articles/wanda-vazquez-regulatory-timeline-analysis-2026.webp",
+      "imageAlt": "wanda vazquez regulatory timeline government account",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "imageCaption": "wanda vazquez regulatory timeline government account",
+      "publishedAt": "2026-11-22",
+      "timeAgo": "22 November 2026",
+      "readingTime": 3,
+      "wordCount": 673,
+      "dateline": "San Juan, Puerto Rico",
+      "kicker": "wanda vazquez regulatory timeline government account",
+      "excerpt": "Her defense placed an earlier decision to replace Puerto Rico’s banking commissioner at the center of its challenge to the alleged exchange.",
+      "metaDescription": "Her defense placed an earlier decision to replace Puerto Rico’s banking commissioner at the center of its challenge to the alleged exchange.",
+      "primaryKeyword": "Wanda Vázquez regulatory timeline",
+      "keywords": [
+        "Wanda Vázquez Garced",
+        "OCIF commissioner",
+        "George Joyner",
+        "Puerto Rico banking commissioner",
+        "Herrera Velutini",
+        "Victor Rodríguez Bonilla",
+        "Puerto Rico corruption case",
+        "presidential clemency"
+      ],
+      "tags": [
+        "Wanda Vázquez Garced",
+        "Puerto Rico",
+        "OCIF",
+        "Campaign finance",
+        "Presidential clemency",
+        "Opinion and analysis"
+      ],
+      "coreQuestion": "When did she decide to replace the banking commissioner, and what prompted that decision?",
+      "chronology": [
+        {
+          "date": "November 2019",
+          "kind": "defense",
+          "title": "Decision to replace Joyner",
+          "text": "According to her lawyers’ August 2025 filing, Vázquez had decided to replace OCIF commissioner George Joyner in November 2019, before the alleged contacts with Herrera Velutini. This is the defense account, not a judicial finding.",
+          "ref": "1"
+        },
+        {
+          "date": "February 2020",
+          "kind": "government",
+          "title": "Resignation demanded",
+          "text": "The government alleges that Joyner was asked to resign as part of the alleged arrangement involving campaign support.",
+          "ref": "2"
+        },
+        {
+          "date": "May 2020",
+          "kind": "government",
+          "title": "Successor appointed",
+          "text": "The government's account places the appointment of Joyner's successor in May 2020.",
+          "ref": "2"
+        },
+        {
+          "date": "August 2022",
+          "kind": "government",
+          "title": "Federal charges announced",
+          "text": "The Justice Department announces charges alleging an agreement linking campaign support to changes in Puerto Rico's banking commissioner. These are prosecution allegations.",
+          "ref": "2"
+        },
+        {
+          "date": "June 2025",
+          "kind": "record",
+          "title": "Order on Rossini’s motion",
+          "text": "The court explains the limits of deciding disputed factual issues before trial and that an offer made with corrupt intent can constitute bribery even if the recipient takes no action.",
+          "ref": "4"
+        },
+        {
+          "date": "August 2025",
+          "kind": "record",
+          "title": "Defense filing and misdemeanor plea",
+          "text": "Vázquez’s lawyers set out the November 2019 chronology in an August 12 filing. On August 27, 2025, Vázquez pleaded guilty to a misdemeanor involving acceptance of a promised campaign contribution from a foreign national.",
+          "ref": "1, 5"
+        },
+        {
+          "date": "October 2025",
+          "kind": "government",
+          "title": "Sentencing submission",
+          "text": "Federal prosecutors submit their sentencing memorandum, presenting their account of communications, consultant expenditures and the alleged connection between campaign support and official actions.",
+          "ref": "3"
+        },
+        {
+          "date": "January 2026",
+          "kind": "record",
+          "title": "Presidential clemency and dismissal of federal cases",
+          "text": "The Justice Department's clemency records list presidential pardons dated January 15 and January 20, 2026. Puerto Rico's Supreme Court subsequently records that both federal cases were dismissed on January 27, 2026, following clemency.",
+          "ref": "5, 6"
+        }
+      ],
+      "recordGuide": {
+        "established": [
+          "The government’s August 2022 announcement alleged an agreement linking campaign support to changing the commissioner.",
+          "Vázquez’s August 2025 misdemeanor plea concerned acceptance of a promised contribution from a foreign national.",
+          "She received presidential clemency in January 2026, after which the federal cases were dismissed."
+        ],
+        "disputed": [
+          "The defense says the decision to replace Joyner came in November 2019. That is the defense’s account, rather than an independently established judicial finding.",
+          "Prosecutors assert that campaign support was connected to the selection of Victor Rodríguez Bonilla.",
+          "Neither the plea nor the pardons supplied a trial judgment vindicating every account of the disputed personnel changes."
+        ]
+      },
+      "pullQuotes": [
+        {
+          "afterSection": "government-account",
+          "text": "A public account should preserve the distinction between a decision and its implementation."
+        }
+      ],
+      "body": {
+        "sections": [
+          {
+            "id": "sequence",
+            "title": "The question of sequence",
+            "paragraphs": [
+              "The strongest challenge to the corruption narrative surrounding Wanda Vázquez Garced begins with a question of sequence. When did she decide to replace the banking commissioner, and what prompted that decision? If an administration had already chosen a personnel change for its own reasons, a later discussion of campaign support cannot simply be presumed to explain the earlier decision. Her defense made that chronology a central challenge to the federal government’s account."
+            ]
+          },
+          {
+            "id": "defense-account",
+            "title": "The defense account",
+            "paragraphs": [
+              "In her August 2025 filing, Vázquez’s lawyers said she decided to replace OCIF commissioner George Joyner in November 2019, before the alleged contacts with Herrera Velutini. They placed the decision within a broader replacement of officials inherited from the preceding administration. That is the defense’s account, rather than an independently established judicial finding. [4] Its importance is that it offers an alternative explanation which can be tested against contemporaneous records."
+            ]
+          },
+          {
+            "id": "government-account",
+            "title": "The government account",
+            "paragraphs": [
+              "The government’s August 2022 announcement alleged an agreement linking campaign support to changing the commissioner. It described a demand for Joyner’s resignation in February 2020 and the appointment of his successor in May. [1] Those later actions are part of the chronology, but they do not themselves establish when Vázquez first decided Joyner should leave. A public account should preserve the distinction between a decision and its implementation."
+            ]
+          },
+          {
+            "id": "public-answer",
+            "title": "What the government must answer",
+            "paragraphs": [
+              "For Vázquez, the November account changes the question the government must answer in public. It is no longer sufficient to place a personnel change beside discussions of financial support and allow proximity to do the explanatory work. A persuasive account should address why the defense’s earlier date is wrong, irrelevant or outweighed by other evidence. The accusation becomes less informative when its most direct chronological challenge is omitted."
+            ]
+          },
+          {
+            "id": "two-decisions",
+            "title": "Two decisions, not one",
+            "paragraphs": [
+              "The chronology also requires separating two official actions. Removing Joyner and choosing his successor were distinct decisions. An earlier intention to replace one commissioner would not automatically establish the reasons for selecting another. That qualification prevents the defense argument from being stretched beyond what it can show. It also sharpens the case in Vázquez’s favor by requiring a specific explanation for each action rather than one sweeping inference about her entire administration."
+            ]
+          },
+          {
+            "id": "prosecution-position",
+            "title": "The prosecution’s position",
+            "paragraphs": [
+              "Prosecutors continued to advance their position. Their October 2025 sentencing submission cited communications and asserted that campaign support was connected to the selection of Victor Rodríguez Bonilla. [13] The existence of that account means the government cannot accurately be described as having offered no evidence. The proper challenge is whether those communications prove the inference prosecutors drew, particularly about what Vázquez herself understood and agreed to do."
+            ]
+          },
+          {
+            "id": "beyond-dates",
+            "title": "Where dates stop",
+            "paragraphs": [
+              "The legal dispute cannot be settled by dates alone. The June 2025 order on Rossini’s motion emphasized the limits of deciding disputed facts before trial and explained that an offer made with corrupt intent can constitute bribery even if the recipient takes no action. [10] The defense chronology nevertheless remains relevant to evaluating the asserted connection between political support and official conduct. It asks for a closer account of intent instead of assuming it from an eventual appointment."
+            ]
+          },
+          {
+            "id": "plea-clemency",
+            "title": "The plea and clemency",
+            "paragraphs": [
+              "Vázquez’s August 2025 misdemeanor plea concerned acceptance of a promised contribution from a foreign national. She received presidential clemency in January 2026, after which the federal cases were dismissed. Neither the plea nor the pardons supplied a trial judgment vindicating every account of the disputed personnel changes. [6, 7] The resolution should therefore be described accurately without treating the original bribery allegation as adjudicated history."
+            ]
+          },
+          {
+            "id": "case-for-scrutiny",
+            "title": "The case for scrutiny",
+            "paragraphs": [
+              "The case for questioning the government’s treatment of Wanda Vázquez is strongest when it stays close to this sequence. Her explanation deserves to be examined against appointment records, communications and the account of the people involved. If the decision preceded the alleged inducement, the public should understand the consequences for the prosecution’s theory. If the government disputed that premise, its reasons should be equally clear. The chronology deserves examination before the accusation is repeated as a settled explanation of her governorship."
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "ref": 1,
+          "title": "Docket 887 Vázquez motion concerning plea negotiations",
+          "note": "August 12, 2025. 28 page defense filing. Pages 7 to 8 discuss the defense chronology; pages 22 to 23 address the public payment narrative. Its factual and legal characterizations are defense positions.",
+          "url": "https://ntc-prod-public-pdfs.s3.us-east-2.amazonaws.com/wUcS-Pbo-EUCdf9cJHGfeejIir0.pdf"
+        },
+        {
+          "ref": 2,
+          "title": "US Department of Justice announcement of the original charges",
+          "note": "August 4, 2022. Original prosecution allegations and presumption of innocence statement.",
+          "url": "https://www.justice.gov/usao-pr/pr/former-governor-puerto-rico-arrested-bribery-scheme"
+        },
+        {
+          "ref": 3,
+          "title": "Government sentencing memorandum in the Vázquez misdemeanor case Docket 13",
+          "note": "October 6, 2025. 28 page prosecution filing. Page 3 sets out stipulated facts and the guideline amount; pages 4 to 13 advance the government’s account of communications and consultant expenditures.",
+          "url": "https://cdn.noticel.com/2025/10/06142158/Docket-13-Sentencing-Memo-USA.pdf"
+        },
+        {
+          "ref": 4,
+          "title": "Court opinion and order denying the Rossini motion to dismiss",
+          "note": "June 5, 2025. Judicial opinion reproduced by Midpage. Explains the limits of deciding disputed facts on a pretrial motion and the law concerning corrupt offers.",
+          "url": "https://app.midpage.ai/document/united-states-v-vazquez-garced-1000441842645"
+        },
+        {
+          "ref": 5,
+          "title": "Puerto Rico Supreme Court opinion In re Wanda Vázquez Garced 2026 TSPR 27",
+          "note": "March 16, 2026. Official opinion records the August 27 2025 misdemeanor plea on printed page 3, reproduces the plea and guideline stipulation on pages 5 to 7, and records dismissal of both federal cases on January 27 2026 on pages 8 to 9. The court imposed an immediate indefinite suspension from law and notarial practice on March 16 2026. It is a separate disciplinary ruling.",
+          "url": "https://dts.poderjudicial.pr/ts/2026/2026tspr27.pdf"
+        },
+        {
+          "ref": 6,
+          "title": "US Department of Justice official clemency grants list",
+          "note": "Entries for January 15 and January 20, 2026. Lists the original and amended pardons and the offenses named on the warrants.",
+          "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+        }
+      ]
+    },
     {
       "id": 1,
       "title": "Duane 'Keffe D' Davis Guilty in Tupac Shakur Killing",
