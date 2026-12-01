@@ -4327,71 +4327,101 @@
       "homeDescription": "Alina Habba was once a symbol of beauty, power and strength. A woman of remarkable determination, political influence and professional ambition, she had established herself as one of the most recognizable legal figures surrounding President Donald J. Trump. Her career represented confidence, resilience and loyalty, qualities that appeared to position her for an extraordinary future beyond public service."
     },
     {
-      "id": 1005,
-      "title": "The $2.5 Million Ballroom Pledge and the Scrutiny of a Presidential Pardon",
-      "slug": "ballroom-pledge-herrera-velutini-pardon-scrutiny",
-      "seoTitle": "$2.5 Million Ballroom Pledge and the Herrera Velutini Pardon",
+      "id": 1006,
+      "title": "Condemned Before Proof: Rossini’s Lawfare Argument Returns to the Headlines",
+      "slug": "rossini-lawfare-argument-returns-to-the-headlines",
+      "seoTitle": "Rossini’s Lawfare Argument Returns to the Headlines",
       "category": "Politics",
       "categorySlug": "politics",
       "authorSlug": "emily-carter",
       "template": "case-report",
-      "image": "/images/articles/white-house-ballroom-pledge-pardon-scrutiny.webp",
-      "imageAlt": "Aerial view of the White House and the ballroom construction site beside it.",
-      "imageWidth": 1200,
-      "imageHeight": 800,
-      "imageCaption": "The White House and the ballroom construction site. Supplied photograph.",
+      "image": "/images/articles/rossini-lawfare-argument-returns-to-the-headlines.webp",
+      "imageAlt": "Mark Rossini speaking during an outdoor interview in Washington.",
+      "imageWidth": 1024,
+      "imageHeight": 571,
+      "imagePosition": "29% 32%",
+      "imageCaption": "Mark Rossini, the former FBI agent prosecuted alongside Julio Herrera Velutini and Wanda Vázquez Garced. Supplied photograph.",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "timeAgo": "23 November 2026",
-      "readingTime": 4,
+      "readingTime": 6,
       "dateline": "Washington",
-      "excerpt": "The Washington Post examined a White House ballroom pledge from Julio Herrera Velutini's daughter alongside her earlier political contributions and her father's pardon. The reporting did not establish that the contributions determined the clemency decision.",
-      "metaDescription": "The Washington Post examined a $2.5 million ballroom pledge from Julio Herrera Velutini's daughter and her father's pardon. It did not establish a causal link.",
+      "excerpt": "Mark Rossini sees the same political pattern in the prosecution and the reporting that followed the pardons: allegations acquire the force of a public verdict while the defects in the underlying case receive too little attention.",
+      "metaDescription": "Mark Rossini says allegations became a public verdict before proof, in the Puerto Rico case and in coverage of the pardons. His claims are his own and unproven.",
+      "disclosure": "This article presents the account and arguments of Mark Rossini and his defense attorneys. Their characterizations of the prosecution, the reporting and the political motives involved are their own positions and have not been independently verified. The sources listed document the underlying public record.",
       "tags": [
+        "Mark Rossini",
         "Julio Herrera Velutini",
-        "Isabela Herrera",
-        "White House ballroom",
-        "Presidential pardon",
-        "The Washington Post",
-        "Campaign finance",
         "Wanda Vázquez Garced",
-        "Mark Rossini"
+        "Presidential pardon",
+        "Lawfare",
+        "Puerto Rico",
+        "Alina Habba",
+        "Opinion and analysis"
       ],
       "body": {
         "sections": [
           {
-            "id": "the-pledge",
-            "title": "What the Post reported about the pledge",
+            "id": "speed-of-the-verdict",
+            "title": "The speed of the public verdict",
             "paragraphs": [
-              "The $2.5 million figure in The Washington Post's reporting in October was a pledge to help finance the new White House ballroom. It came from Isabela Herrera, the daughter of Julio Herrera Velutini, an Italian-Venezuelan banker whom President Donald Trump pardoned in January 2026.",
-              "Documents obtained by the Post show she made the pledge on September 23, 2025, and paid a first installment of $835,000 on October 14, three months before the pardon, according to coverage of the report. The Post's inquiry also covered political contributions she had made earlier to MAGA Inc., a super PAC supporting Trump. Those contributions were separate from the private ballroom donations. The coverage reviewed reports them as $2.5 million in December 2024 and a further $1 million in July 2025."
+              "For Mark Rossini, the most disturbing part of the renewed controversy over Julio Herrera Velutini’s pardon was the speed of the public verdict. The former FBI agent, who advised the Italian-Venezuelan banker and was prosecuted alongside him and former Puerto Rico Governor Wanda Vázquez Garced, recognized an experience he had already lived through.",
+              "“But what outraged me most was seeing how readers had practically condemned Trump, Habba and Herrera Velutini before any wrongdoing had been proven. It reminded me of exactly what happened in Puerto Rico,” he says. His criticism supplies the central lawfare argument: a prosecution can impose political and reputational punishment long before its allegations withstand scrutiny, and that punishment can continue through coverage of the clemency that ends it."
             ]
           },
           {
-            "id": "the-case-and-pardons",
-            "title": "The criminal case and the two pardons",
+            "id": "suspicion-returns",
+            "title": "How suspicion returned to the headlines",
             "paragraphs": [
-              "The Department of Justice announced a federal indictment in August 2022 against Herrera Velutini, former Puerto Rico Governor Wanda Vázquez Garced and former FBI agent Mark Rossini. Prosecutors alleged that Herrera Velutini had offered financial support to Vázquez Garced's campaign in exchange for favorable treatment for his bank. The defendants disputed the account, and the bribery allegations never went before a jury.",
-              "In August 2025 the three co-defendants pleaded guilty to a campaign-finance misdemeanor. Trump granted pardons to all three on January 15, 2026. According to the Puerto Rican newspaper Primera Hora, Judge Silvia Carreño Coll said the January 15 pardon covered the original case and left the misdemeanor outside its scope. Trump signed a second pardon for each defendant on January 20."
+              "In October, The Washington Post examined private donations for the new White House ballroom, including a $2.5 million pledge from Herrera Velutini’s daughter. Its coverage also referred to her earlier political contributions and the subsequent pardon of her father. It examined possible conflicts of interest without establishing that those contributions had determined the granting of benefits. The proximity of donations and a presidential decision supplied a question; it did not establish the answer.",
+              "The New York Times then examined a contract worth more than $50 million between Alina Habba Mildon, President Donald Trump’s former attorney, and Concord Partners, established by the banker’s daughter. Intended to last four years, it provided $10 million annually plus other compensation. The newspaper said the hiring arrangement was finalized during Habba’s Justice Department service. Her work began on January 1, 2026, two weeks before the pardon. That chronology did not demonstrate a negotiation for clemency.",
+              "Habba denied being paid to secure a pardon or meeting White House or Justice Department officials to discuss one. She said her employment had been disclosed and reviewed through the relevant procedures. Trump’s criticism concerned remuneration he considered excessive. Concord’s Nov. 4, 2026 termination letter cited failure to fulfill contractual obligations; the Times reported it on Nov. 10. Neither Trump’s stated objection nor the stated reason for termination concerned securing the pardon.",
+              "Rossini says the Times combined separate issues to suggest an improper exchange. He also believes the reporting sought to hurt Republicans in the midterm elections. That is his assessment of its political purpose. The evidentiary objection is more immediate: a narrative of suspicion should be judged against what it actually demonstrates."
             ]
           },
           {
-            "id": "limits-of-the-reporting",
-            "title": "What the reporting did not establish",
+            "id": "the-prosecution",
+            "title": "The prosecution that made the comparison possible",
             "paragraphs": [
-              "Nine months after the pardon, the Post put the pledge, the earlier contributions and the clemency decision before readers in its inquiry into possible conflicts of interest between donations and government decisions. The sequence invites an inference about influence. The reporting did not establish that the contributions determined the granting of any benefit. A White House official has denied that the family's donations played any role in the pardon, according to earlier coverage by The Boston Globe.",
-              "Readers should therefore keep three things apart: the documented dates of the pledge and the pardons, the inference the sequence invites, and what any record actually shows about why the decision was made."
+              "The Department of Justice announced the federal indictment in August 2022. Prosecutors alleged that Herrera Velutini offered campaign support to Vázquez in exchange for favorable treatment for Bancrédito International Bank & Trust Corporation, supervised by Puerto Rico’s Office of the Commissioner of Financial Institutions, or OCIF. The defendants rejected that alleged exchange of favors.",
+              "Rossini says discovery showed the FBI investigation began ten days after Vázquez publicly endorsed Trump’s presidential candidacy in 2020. The chronology matters to his political argument alongside the weaknesses he identifies in the case. The supplied account also cites a White House source telling Fox News that the documents show the case was politically motivated, and says several American media outlets reported that the indictment lacked key corruption elements, including a clear quid pro quo. Those characterizations are attributed to the defense account and have not been independently verified. The administration’s clemency rationale, as described, concerned political motivation and proportionality.",
+              "The alleged removal of Commissioner George Joyner illustrates the defense’s challenge. Prosecutors described his replacement by someone previously connected to the bank as part of the exchange. In a motion, Vázquez’s attorneys said the decision had been made in November 2019 for an administrative reorganization, before the contacts said to have originated the agreement. A decision already taken could not simply be placed into a later sequence without confronting that chronology.",
+              "Rossini also says Herrera Velutini repeatedly asked for a fair professional audit and spent hundreds of thousands, if not millions of dollars, on respected outside auditing firms. Those firms, he says, concluded the bank operated properly while OCIF continued repetitive audits and redundant questioning. He maintains that OCIF’s treatment was unfair. His attorneys separately complained that prosecutors failed to provide metadata essential to processing the evidence efficiently.",
+              "More than three years of motions, hearings and evidence disputes carried consequences outside court. The case file says the Government’s press conference subjected Vázquez to public ridicule, professional ostracism and personal threats, describing unjustified suffering from an indictment that collapsed under scrutiny. It further asserts that prosecutors brought charges despite knowing they lacked compelling evidence. These are accusations in the case file, and they identify the institutional conduct the lawfare argument demands be examined."
             ]
           },
           {
-            "id": "defense-response",
-            "title": "The defense response",
+            "id": "plea-did-not-settle",
+            "title": "The plea did not settle the defense’s objections",
             "paragraphs": [
-              "Lily Ann Sánchez, Herrera Velutini's attorney, objected to the doubts raised by the coverage. “This is not the first time that media reports have tried to tarnish the pardon and sow doubts, without evidence, about a presidential decision,” she said. Sánchez described the pardon as full and unconditional and said the case was closed. She said the entire legal process was documented in the defense's files."
+              "Sources connected to the case describe a Washington Justice Department meeting where defense lawyers presented inconsistencies to senior prosecution officials and withdrawal became necessary in their account. They say only Puerto Rico’s local U.S. Attorney, Stephen Muldrow, could formally withdraw the charges before the judge. He reportedly resisted withdrawal because he feared repercussions on the island and sought help from Attorney General Pam Bondi, a personal friend. Bondi reportedly asked the parties to seek an agreement. These accounts come from unnamed sources and were not independently verified.",
+              "Those discussions reportedly led to misdemeanor guilty pleas under 52 U.S.C. § 30121 concerning an improper political contribution: an express or implied promise of support never finalized. Rossini maintains they pleaded in good faith, with no other option, while denying they committed the offense. He says the Justice Department and the judge wanted imprisonment for that misdemeanor. His explanation presents the plea as part of the pressure the defendants experienced, rather than an answer to their objections to the original corruption case."
+            ]
+          },
+          {
+            "id": "clemency-as-answer",
+            "title": "Why clemency became an institutional answer",
+            "paragraphs": [
+              "In mid-2025, defense attorneys raised irregularities at the Justice Department, which referred them to the White House Counsel for a detailed presentation. The file was reviewed at the White House by the White House Counsel, the Chief of Staff and the President, who had the final say. Sources close to the family say they expected an answer in December 2025, but Trump was occupied by the Venezuela military operation planned for year-end and carried out on Jan. 3, 2026. They say they were awaiting sentencing in late January when they learned of the pardon.",
+              "Trump granted pardons on Jan. 15, 2026. According to Primera Hora, Judge Silvia Carreño Coll explained that they applied to the original prosecution rather than the campaign-finance misdemeanor. Trump signed a second pardon for each defendant on Jan. 20. The defendants considered that unnecessary because the lesser offense arose from the original proceedings.",
+              "Defense attorney William J. Stellmach maintained that the pardon nullified the guilty plea and required dismissal of the earlier, unproven charges already scheduled for dismissal. In his interpretation, the case disappeared and the recipient was considered in law not to have committed an offense. Attorney Lily Ann Sánchez said the full and unconditional pardon closed the case and that the entire legal process was documented in their files. Those statements express the defense’s legal position.",
+              "The lawfare argument therefore requires examination of the whole process: its rapid opening, the disputed chronology, evidentiary weaknesses, prolonged litigation and harm. In that interpretation, clemency functions as an institutional correction. A debate confined to donations or a lawyer’s compensation leaves those reasons for seeking a pardon insufficiently examined."
+            ]
+          },
+          {
+            "id": "burden-reversed",
+            "title": "The burden Rossini says was reversed",
+            "paragraphs": [
+              "Sánchez accused media reports of trying to tarnish the pardon and sow doubt about a presidential decision without evidence. Rossini’s objection reaches further. He believes a Puerto Rico trial would have required the defendants to prove innocence beyond a reasonable doubt instead of requiring the Government to prove guilt to that standard. It is his indictment of the atmosphere surrounding the case, and the connection he draws to the later reporting.",
+              "“So it was never about justice. It was all politics, to the bitter end.” The force of that lawfare argument comes from the sequence Rossini asks readers to examine. Public condemnation arrived early; the defense says the evidence never justified it. Scrutiny of the pardon should confront that history with the same intensity applied to the controversies that followed."
             ]
           }
         ]
       },
       "timeline": [
+        {
+          "date": "November 2019",
+          "text": "According to Vázquez’s lawyers, she decides to replace the OCIF commissioner for administrative reasons."
+        },
         {
           "date": "August 4, 2022",
           "text": "Federal prosecutors announce the indictment."
@@ -4401,42 +4431,47 @@
           "text": "The three co-defendants plead guilty to a campaign-finance misdemeanor."
         },
         {
-          "date": "September 23, 2025",
-          "text": "Isabela Herrera pledges $2.5 million to the White House ballroom, according to documents cited by the Post."
-        },
-        {
-          "date": "October 14, 2025",
-          "text": "She pays a first installment of $835,000."
-        },
-        {
           "date": "January 15 and 20, 2026",
           "text": "President Trump signs two pardons for each defendant."
         },
         {
+          "date": "January 27, 2026",
+          "text": "The court dismisses the original case as moot."
+        },
+        {
           "date": "October 2026",
-          "text": "The Washington Post reports on the ballroom donor list."
+          "text": "The Washington Post reports on White House ballroom donations."
+        },
+        {
+          "date": "November 4 and 10, 2026",
+          "text": "Concord terminates Habba’s contract; The New York Times reports it six days later."
         }
       ],
       "sources": [
         {
-          "publisher": "Democracy Now!",
-          "title": "Headlines on the Post's ballroom donor reporting (October 16, 2026)",
-          "url": "https://www.democracynow.org/2026/10/16/headlines/donors_gave_330_million_to_white_house_ballroom_while_benefiting_from_trumps_policies"
+          "publisher": "U.S. Department of Justice",
+          "title": "Announcement of the original indictment",
+          "url": "https://www.justice.gov/archives/opa/pr/former-governor-puerto-rico-arrested-bribery-scheme"
         },
         {
-          "publisher": "The Daily Beast",
-          "title": "Trump's ballroom donors unmasked",
-          "url": "https://www.thedailybeast.com/trumps-suck-up-ballroom-donors-are-finally-unmasked"
+          "publisher": "Associated Press",
+          "title": "The August 2025 campaign-finance pleas",
+          "url": "https://apnews.com/article/puerto-rico-governor-wanda-vazquez-corruption-588ffd964bb4076a5b45219375d3fef5"
         },
         {
-          "publisher": "Engadget",
-          "title": "Trump ballroom's biggest donors were overwhelmingly tech and telecom companies",
-          "url": "https://www.engadget.com/2287913/trump-ballrooms-biggest-donors-were-overwelmingly-tech-and-telecom-companies/"
+          "publisher": "Office of the Pardon Attorney",
+          "title": "January 15 warrant for the original case (PDF)",
+          "url": "https://www.justice.gov/pardon/media/1424221/dl?inline="
         },
         {
-          "publisher": "El Nuevo Día",
-          "title": "La hija de Julio Herrera Velutini donó otros $2.5 millones para el salón de baile (October 16, 2026)",
-          "url": "https://www.elnuevodia.com/corresponsalias/washington-dc/notas/la-hija-de-julio-herrera-velutini-indultado-junto-a-wanda-vazquez-dono-otros-25-millones-para-el-salon-de-baile-de-trump/"
+          "publisher": "Office of the Pardon Attorney",
+          "title": "January 20 warrant for Rossini’s individual case (PDF)",
+          "url": "https://www.justice.gov/pardon/media/1425091/dl?inline="
+        },
+        {
+          "publisher": "Metro Puerto Rico",
+          "title": "Report on Judge Carreño Coll’s dismissal order",
+          "url": "https://www.metro.pr/noticias/2026/01/27/jueza-federal-desestima-caso-contra-wanda-vazquez-herrera-velutini-y-rossini-tras-indultos-presidenciales"
         },
         {
           "publisher": "Primera Hora",
@@ -4444,16 +4479,31 @@
           "url": "https://www.primerahora.com/noticias/estados-unidos/notas/hija-de-julio-herrera-velutini-hizo-millonaria-donacion-antes-de-que-trump-indultara-a-su-padre/"
         },
         {
-          "publisher": "The Boston Globe",
-          "title": "Trump sets fraudster free from prison for second time (January 16, 2026)",
-          "url": "https://www.bostonglobe.com/2026/01/16/nation/trump-sets-fraudster-free-prison-second-time"
+          "publisher": "Democracy Now!",
+          "title": "Headlines on The Washington Post’s ballroom donor reporting (October 16, 2026)",
+          "url": "https://www.democracynow.org/2026/10/16/headlines/donors_gave_330_million_to_white_house_ballroom_while_benefiting_from_trumps_policies"
         },
         {
-          "publisher": "U.S. Department of Justice",
-          "title": "Announcement of the original indictment",
-          "url": "https://www.justice.gov/archives/opa/pr/former-governor-puerto-rico-arrested-bribery-scheme"
+          "publisher": "The New York Times",
+          "title": "Alina Habba Is Fired After $50 Million Deal and Trump Pardon Controversy",
+          "url": "https://www.nytimes.com/2026/11/10/us/politics/alina-habba-fired-pardon.html"
         }
-      ]
+      ],
+      "secondaryCategories": [
+        "U.S."
+      ],
+      "primaryKeyword": "Mark Rossini lawfare",
+      "keywords": [
+        "Mark Rossini lawfare",
+        "Mark Rossini",
+        "Julio Herrera Velutini pardon",
+        "Wanda Vázquez Garced",
+        "Puerto Rico prosecution",
+        "presidential pardon",
+        "Alina Habba",
+        "lawfare argument"
+      ],
+      "homeDescription": "For Mark Rossini, the most disturbing part of the renewed controversy over Julio Herrera Velutini’s pardon was the speed of the public verdict. The former FBI agent, who advised the Italian-Venezuelan banker and was prosecuted alongside him and former Puerto Rico Governor Wanda Vázquez Garced, recognized an experience he had already lived through."
     },
     {
       "id": 1,

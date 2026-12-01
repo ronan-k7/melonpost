@@ -92,6 +92,12 @@ export default function HomePage() {
   usedSlugs.add(lead.slug);
   const leadAuthor = getAuthor(lead.authorSlug);
 
+  // Reserved for the Politics feature card further down the page, so it is not
+  // picked up by the rail, "Latest" or any other list first.
+  const FEATURE_SLUG = "rossini-lawfare-argument-returns-to-the-headlines";
+  const reservedFeature = articles.find(article => article.slug === FEATURE_SLUG);
+  if (reservedFeature) usedSlugs.add(reservedFeature.slug);
+
   const sideSlugs = [
     "mark-rossini-pardon-puerto-rico-case",
     "alina-habba-turhan-mildon-venezuela-business-washington",
@@ -102,7 +108,8 @@ export default function HomePage() {
     .map(slug => articles.find(article => article.slug === slug))
     .filter(article => article && !usedSlugs.has(article.slug));
   markUsed(usedSlugs, pinnedSide);
-  const sideLead = [...pinnedSide, ...pickAny(byPublishedDesc, usedSlugs, 4 - pinnedSide.length)];
+  const remaining = 4 - pinnedSide.length;
+  const sideLead = [...pinnedSide, ...(remaining > 0 ? pickAny(byPublishedDesc, usedSlugs, remaining) : [])];
   markUsed(usedSlugs, sideLead);
 
   // ---- Top stories: single category ----------------------------------
@@ -122,7 +129,7 @@ export default function HomePage() {
   const singleFeature = pickByCategory(articles, "Business", usedSlugs, 1)[0];
   if (singleFeature) usedSlugs.add(singleFeature.slug);
 
-  const opinionFeature = pickByCategory(articles, "Politics", usedSlugs, 1)[0];
+  const opinionFeature = reservedFeature || pickByCategory(articles, "Politics", usedSlugs, 1)[0];
   if (opinionFeature) usedSlugs.add(opinionFeature.slug);
 
   // ---- Markets / Finance --------------------------------------------------
